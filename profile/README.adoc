@@ -55,7 +55,7 @@ We make significant contributions to various projects, so this is where we put o
 * **link:https://github.com/dev-centr/open-folder-with-cursor[open-folder-with-cursor]:** Shell extension to open folders with Cursor IDE in Windows.
 * **link:https://github.com/dev-centr/github-actions-editor[github-actions-editor]:** A visual editor for GitHub Actions.
 * **link:https://github.com/dev-centr/nvm-passthru[nvm-passthru]:** Node version manager passthrough utility.
-* **link:https://github.com/dev-centr/antigravity-auto-accept-commands[antigravity-auto-accept-commands]:** Automation for AI agent command approvals.
+* **link:https://github.com/dev-centr/antigravity-auto-accept[antigravity-auto-accept]:** Automation for AI agent command approvals.
 
 === 🍴 Forks & Upstream
 

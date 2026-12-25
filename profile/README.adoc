@@ -20,7 +20,7 @@ The marketing site mirrors these under link:https://github.com/dev-centr/devcent
 == 🚀 Key Destinations
 
 * **Landing Page:** link:https://devcentr.org[devcentr.org]
-* **App Homepage:** link:https://devcentr.app[devcentr.app]
+* **DevHome:** link:https://devcentr.org/devhome[devcentr.org/devhome]
 * **Documentation:** link:https://docs.devcentr.org[docs.devcentr.org]
 
 == Sister Organizations
@@ -45,7 +45,7 @@ We make significant contributions to various projects, so this is where we put o
 
 === 🧩 Core
 
-* **link:https://github.com/dev-centr/devcentr.app[devcentr.app]:** The application homepage and web presence.
+* **link:https://github.com/dev-centr/devcentr.org[devcentr.org]:** Organization website and flagship DevHome marketing site.
 * **link:https://github.com/dev-centr/docs[docs]:** Centralized documentation site built with Antora.
 * **link:https://github.com/dev-centr/templates[templates]:** Golden paths and project templates.
 

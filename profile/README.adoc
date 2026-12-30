@@ -22,6 +22,7 @@ The marketing site mirrors these under link:https://github.com/dev-centr/devcent
 * **Landing Page:** link:https://devcentr.org[devcentr.org]
 * **DevHome:** link:https://devcentr.org/devhome[devcentr.org/devhome]
 * **Documentation:** link:https://docs.devcentr.org[docs.devcentr.org]
+* **Git-GUD:** link:https://git-gud.devcentr.org[git-gud.devcentr.org]
 
 == Sister Organizations
 
@@ -56,6 +57,7 @@ We make significant contributions to various projects, so this is where we put o
 * **link:https://github.com/dev-centr/github-actions-editor[github-actions-editor]:** A visual editor for GitHub Actions.
 * **link:https://github.com/dev-centr/nvm-passthru[nvm-passthru]:** Node version manager passthrough utility.
 * **link:https://github.com/dev-centr/antigravity-auto-accept[antigravity-auto-accept]:** Automation for AI agent command approvals.
+* **link:https://github.com/dev-centr/git-gud[git-gud]:** Plain-English Git reference hosted at link:https://git-gud.devcentr.org[git-gud.devcentr.org].
 
 === 🍴 Forks & Upstream
 
